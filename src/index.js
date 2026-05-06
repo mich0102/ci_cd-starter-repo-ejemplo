@@ -27,6 +27,7 @@ const server = http.createServer((req, res) => {
     }));
     return;
   }
+  
 
   // Health check - lo usa Kubernetes / load balancers para
   // saber si la app está viva. CONCEPTO CLAVE de DevOps.
